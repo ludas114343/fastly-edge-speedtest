@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/all"
   ],
   "http_status": 200,
-  "sha256": "666897ecbf9022b95fafa4b8569708819aaf6df36db662fd0d70bcb8defb3acd",
+  "sha256": "09e2eef481a2e1cea81d7790a0f70e186b4ee93b0dc2400cff71300a0b8a964f",
   "node_count": 21,
   "status": "VERIFIED_PROXY",
   "unfinished": false,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Successfully passed 9-round VLESS and generate_204 hard gates with stable egress route",
-    "verified_at": "2026-11-30T00:00:17.804140+00:00"
+    "verified_at": "2026-11-30T07:59:32.204371+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-11-30T00:00:17.812753+00:00"
+  "verified_at": "2026-11-30T07:59:32.218817+00:00"
 }
