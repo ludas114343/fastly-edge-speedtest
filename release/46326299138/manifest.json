@@ -1,0 +1,19 @@
+{
+  "head_sha": "7c90439d38a26b474f5d57f28bd732bc9e774450",
+  "manifest_digest": "5db02c28b353919791f4f9d023f95b0af18e92dd2d6c48ed46181f0942dc83a0",
+  "run_id": "46326299138",
+  "run_url": "https://github.com/ludas114343/fastly-edge-speedtest/actions/runs/46326299138",
+  "status": "PROMOTED",
+  "subscription_files": {
+    "clash.yaml": "666897ecbf9022b95fafa4b8569708819aaf6df36db662fd0d70bcb8defb3acd",
+    "clash_all.yaml": "666897ecbf9022b95fafa4b8569708819aaf6df36db662fd0d70bcb8defb3acd",
+    "clash_cloudflare.yaml": "34ac01ec9df56b378f27fd33157c548f616a3ea1b78ccfd85801e5ae66f341c1",
+    "clash_edgeone.yaml": "213934ba72e73a431b4ddb2c209e8256fc963e2b4ca180ae3c0119418a248a16",
+    "clash_fastly.yaml": "826f0f5820eeb75688e8bdde61a50634b63d7d337e050540da3ff0573d135060",
+    "clash_netlify.yaml": "15564e9fb56b21a38e9dbf27b640254ed66b5b9fd66db4e79cfcef858fe850d9",
+    "clash_northflank.yaml": "34a25bd75fc45efecfcb003638e9e94197517e61cfe5aed18a622fdbe9c7167d",
+    "clash_supabase.yaml": "0cac2801ab8db3a22dde34d65881fbd0fb13ad89f8586122f59b0b0d7a413b8b",
+    "clash_wasmer.yaml": "16c499804e00c57b327771a6c4b2678279d27bf08da298f777f6a586f27a0f7e"
+  },
+  "timestamp": "2026-11-30T00:00:18.020072+00:00"
+}
