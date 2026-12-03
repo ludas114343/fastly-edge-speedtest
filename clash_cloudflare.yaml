@@ -29,4 +29,4 @@ metadata:
   tested_run_id: '20260922_133327'
   reason: Cloudflare Workers edgetunnel requires explicit PROXYIP for VLESS WS outbound
     dial; direct non-standard egress is blocked by V8 isolate sandbox
-  verified_at: '2026-12-02T15:02:30.529426+00:00'
+  verified_at: '2026-12-03T08:10:09.905963+00:00'
