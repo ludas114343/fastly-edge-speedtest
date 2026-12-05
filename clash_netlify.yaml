@@ -29,4 +29,4 @@ metadata:
   tested_run_id: '20260922_133327'
   reason: Netlify edge ingress terminates inbound RFC 6455 WebSocket 101 upgrade with
     HTTP 502 Bad Gateway
-  verified_at: '2026-12-05T08:27:59.869487+00:00'
+  verified_at: '2026-12-05T11:46:15.118953+00:00'
