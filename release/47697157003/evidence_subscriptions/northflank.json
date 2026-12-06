@@ -1,0 +1,28 @@
+{
+  "token": "northflank",
+  "url_path": "/northflank",
+  "https_url": "https://speedtest.ludash.top/northflank",
+  "alternate_urls": [
+    "https://speedtest.ruoyemu.asia/northflank",
+    "https://wasmer-sub.cccp2427.workers.dev/northflank",
+    "https://sub.ruoyemu.asia/northflank"
+  ],
+  "http_status": 200,
+  "sha256": "ffd2f3c26a06bc0213533229c9fe721eeeff85b4afc3f1400a26b3bc17cb0e7c",
+  "node_count": 1,
+  "status": "VERIFIED_PROXY",
+  "unfinished": false,
+  "metadata": {
+    "status": "VERIFIED_PROXY",
+    "platform": "northflank",
+    "node_count": 1,
+    "unfinished": false,
+    "head_sha": "816aa23bbc23e2e3d7a5e3842dd1390b49abbd0c",
+    "run_id": "20260922_133327",
+    "tested_run_id": "20260922_133327",
+    "reason": "Successfully passed 9-round VLESS and generate_204 hard gates with stable egress route",
+    "verified_at": "2026-12-06T20:21:51.828621+00:00"
+  },
+  "yaml_valid": true,
+  "verified_at": "2026-12-06T20:21:51.830380+00:00"
+}
