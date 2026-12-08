@@ -1,0 +1,28 @@
+{
+  "token": "cloudflare",
+  "url_path": "/cloudflare",
+  "https_url": "https://speedtest.ludash.top/cloudflare",
+  "alternate_urls": [
+    "https://speedtest.ruoyemu.asia/cloudflare",
+    "https://wasmer-sub.cccp2427.workers.dev/cloudflare",
+    "https://sub.ruoyemu.asia/cloudflare"
+  ],
+  "http_status": 200,
+  "sha256": "c7b5fb18ec69b07c189fd97081b3f78b2e5824db4003f695035973dabd734912",
+  "node_count": 0,
+  "status": "NO_VERIFIED_PROXY",
+  "unfinished": true,
+  "metadata": {
+    "status": "NO_VERIFIED_PROXY",
+    "platform": "cloudflare",
+    "node_count": 0,
+    "unfinished": true,
+    "head_sha": "816aa23bbc23e2e3d7a5e3842dd1390b49abbd0c",
+    "run_id": "20260922_133327",
+    "tested_run_id": "20260922_133327",
+    "reason": "Cloudflare Workers edgetunnel requires explicit PROXYIP for VLESS WS outbound dial; direct non-standard egress is blocked by V8 isolate sandbox",
+    "verified_at": "2026-12-08T04:16:21.717574+00:00"
+  },
+  "yaml_valid": true,
+  "verified_at": "2026-12-08T04:16:21.718297+00:00"
+}
