@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/edgeone"
   ],
   "http_status": 200,
-  "sha256": "aaf0fe7d3e23b447e658c705acbe6d729d21c790e5e0778b4877dc9918e0cd83",
+  "sha256": "71778fda235bdebceaf6ec545131afc0d981f424b9a787f65baea72b9c8e22a7",
   "node_count": 0,
   "status": "NO_VERIFIED_PROXY",
   "unfinished": true,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Tencent Cloud EdgeOne free tier prohibits arbitrary TCP socket dial and terminates WebSocket proxying on overseas edge nodes",
-    "verified_at": "2026-12-08T04:16:21.719987+00:00"
+    "verified_at": "2026-12-08T18:07:32.559983+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-08T04:16:21.720680+00:00"
+  "verified_at": "2026-12-08T18:07:32.560806+00:00"
 }
