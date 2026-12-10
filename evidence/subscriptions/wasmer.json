@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/wasmer"
   ],
   "http_status": 200,
-  "sha256": "d89ef899525a2a9c2b824f68e0f12b86ec037943176c0f807f5587376808a069",
+  "sha256": "a573974256ee4f79705b81c3c77945510d1431ae34b0fa63ee578f1fbb45999a",
   "node_count": 4,
   "status": "VERIFIED_PROXY",
   "unfinished": false,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Successfully passed 9-round VLESS and generate_204 hard gates with stable egress route",
-    "verified_at": "2026-12-09T20:40:06.893585+00:00"
+    "verified_at": "2026-12-10T03:20:21.000707+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-09T20:40:06.896592+00:00"
+  "verified_at": "2026-12-10T03:20:21.003154+00:00"
 }
