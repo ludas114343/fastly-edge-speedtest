@@ -451,4 +451,4 @@ metadata:
   tested_run_id: '20260922_133327'
   reason: Successfully passed 9-round VLESS and generate_204 hard gates with stable
     egress route
-  verified_at: '2026-12-10T09:26:39.462506+00:00'
+  verified_at: '2026-12-11T05:46:20.139594+00:00'
