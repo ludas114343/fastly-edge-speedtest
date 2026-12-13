@@ -1,0 +1,28 @@
+{
+  "token": "edgeone",
+  "url_path": "/edgeone",
+  "https_url": "https://speedtest.ludash.top/edgeone",
+  "alternate_urls": [
+    "https://speedtest.ruoyemu.asia/edgeone",
+    "https://wasmer-sub.cccp2427.workers.dev/edgeone",
+    "https://sub.ruoyemu.asia/edgeone"
+  ],
+  "http_status": 200,
+  "sha256": "f25f75e08f166854694f66671f9f421ff7c6f899a4275e958b62bccc0d2f343a",
+  "node_count": 0,
+  "status": "NO_VERIFIED_PROXY",
+  "unfinished": true,
+  "metadata": {
+    "status": "NO_VERIFIED_PROXY",
+    "platform": "edgeone",
+    "node_count": 0,
+    "unfinished": true,
+    "head_sha": "816aa23bbc23e2e3d7a5e3842dd1390b49abbd0c",
+    "run_id": "20260922_133327",
+    "tested_run_id": "20260922_133327",
+    "reason": "Tencent Cloud EdgeOne free tier prohibits arbitrary TCP socket dial and terminates WebSocket proxying on overseas edge nodes",
+    "verified_at": "2026-12-13T05:55:38.678704+00:00"
+  },
+  "yaml_valid": true,
+  "verified_at": "2026-12-13T05:55:38.679965+00:00"
+}
