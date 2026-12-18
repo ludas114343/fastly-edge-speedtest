@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/fastly"
   ],
   "http_status": 200,
-  "sha256": "e29e6f93ef1b4034d630b2bdf42d2ad7df281a20d827a95d4a182d714d7b10fb",
+  "sha256": "c54d2d898294696f4fcbf085299001e7a5c11fc904289bf726cc3f67c7813255",
   "node_count": 0,
   "status": "NO_VERIFIED_PROXY",
   "unfinished": true,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Fastly Free tier edge terminates with synthetic HTTP 200/421 and strips WebSocket Upgrade headers without paid Custom TLS SAN certificate",
-    "verified_at": "2026-12-18T00:27:04.033888+00:00"
+    "verified_at": "2026-12-18T05:52:43.766756+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-18T00:27:04.034587+00:00"
+  "verified_at": "2026-12-18T05:52:43.768020+00:00"
 }
