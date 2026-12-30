@@ -29,4 +29,4 @@ metadata:
   tested_run_id: '20260922_133327'
   reason: Fastly Free tier edge terminates with synthetic HTTP 200/421 and strips
     WebSocket Upgrade headers without paid Custom TLS SAN certificate
-  verified_at: '2026-12-30T19:52:46.006446+00:00'
+  verified_at: '2026-12-30T21:14:56.733116+00:00'

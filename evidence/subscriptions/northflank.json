@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/northflank"
   ],
   "http_status": 200,
-  "sha256": "cfebd9ef95322edd05a6b5aab59777a7483511298e4ec5db7971813378e8dc79",
+  "sha256": "10341a01cae1527ee7b5aa150400cb2c4f68f6ef6f70ccee7e6842015283f133",
   "node_count": 1,
   "status": "VERIFIED_PROXY",
   "unfinished": false,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Successfully passed 9-round VLESS and generate_204 hard gates with stable egress route",
-    "verified_at": "2026-12-30T19:49:32.448880+00:00"
+    "verified_at": "2026-12-30T21:14:56.730221+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-30T19:49:32.450946+00:00"
+  "verified_at": "2026-12-30T21:14:56.731995+00:00"
 }
