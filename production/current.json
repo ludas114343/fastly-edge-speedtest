@@ -1,21 +1,21 @@
 {
-  "active_release": "release/52636816129",
-  "head_sha": "369c252c7bd4355ced9f453e1d07e5a379e815b7",
+  "active_release": "release/52691442808",
+  "head_sha": "584ae886955c0f8cb4ea7f254261721cc9db51e3",
   "last_known_good": {
+    "manifest_digest": "f18bd171669d0cd1b47ea056d581a92ee2727495b781c8ae6d04d63c4d8c9cc9",
+    "promoted_at": "2026-12-30T06:03:25.541579+00:00",
+    "run_id": "52691442808"
+  },
+  "manifest_digest": "f18bd171669d0cd1b47ea056d581a92ee2727495b781c8ae6d04d63c4d8c9cc9",
+  "manifest_path": "release/52691442808/manifest.json",
+  "node_count": 21,
+  "previous_good": {
     "manifest_digest": "9629385a68819ac737586f3237b282d4d51abe0d8acf5c7573e3c84c60369fc8",
     "promoted_at": "2026-12-29T23:27:51.717024+00:00",
     "run_id": "52636816129"
   },
-  "manifest_digest": "9629385a68819ac737586f3237b282d4d51abe0d8acf5c7573e3c84c60369fc8",
-  "manifest_path": "release/52636816129/manifest.json",
-  "node_count": 21,
-  "previous_good": {
-    "manifest_digest": "bfdb5a47da8e31ea7e892eaee978460eb31aa5f9581e7fd5e32ea0318791ed36",
-    "promoted_at": "2026-12-29T17:09:03.525074+00:00",
-    "run_id": "52571369017"
-  },
-  "run_id": "52636816129",
-  "run_url": "https://github.com/ludas114343/fastly-edge-speedtest/actions/runs/52636816129",
+  "run_id": "52691442808",
+  "run_url": "https://github.com/ludas114343/fastly-edge-speedtest/actions/runs/52691442808",
   "status": "HEALTHY",
-  "timestamp": "2026-12-29T23:27:51.717024+00:00"
+  "timestamp": "2026-12-30T06:03:25.541579+00:00"
 }
