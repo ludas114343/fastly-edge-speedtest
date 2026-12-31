@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/cloudflare"
   ],
   "http_status": 200,
-  "sha256": "541627bd033bd66db99a4d843a435706a0a2fc18b455106b2d385ae8bfc62b9f",
+  "sha256": "bc04184ed9b8c82ed923c220628afabe054a9b78fad1ec905cfb191e4db0ac24",
   "node_count": 0,
   "status": "NO_VERIFIED_PROXY",
   "unfinished": true,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Cloudflare Workers edgetunnel requires explicit PROXYIP for VLESS WS outbound dial; direct non-standard egress is blocked by V8 isolate sandbox",
-    "verified_at": "2026-12-31T14:20:16.177085+00:00"
+    "verified_at": "2026-12-31T20:10:23.790165+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-31T14:20:16.178330+00:00"
+  "verified_at": "2026-12-31T20:10:23.800094+00:00"
 }
