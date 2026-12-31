@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/netlify"
   ],
   "http_status": 200,
-  "sha256": "dd446a9305060b93ca7f721aa8c5127d283c2e33d559c5ed2d5558b0e4cefca9",
+  "sha256": "644e13629292355fb7f00f139f22cf03e7a5ef0908d2f680eb4f2d43007ce011",
   "node_count": 0,
   "status": "NO_VERIFIED_PROXY",
   "unfinished": true,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Netlify edge ingress terminates inbound RFC 6455 WebSocket 101 upgrade with HTTP 502 Bad Gateway",
-    "verified_at": "2026-12-31T20:14:17.967571+00:00"
+    "verified_at": "2026-12-31T21:19:49.043832+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2026-12-31T20:14:17.968484+00:00"
+  "verified_at": "2026-12-31T21:19:49.044501+00:00"
 }
