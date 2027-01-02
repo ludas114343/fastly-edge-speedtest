@@ -29,4 +29,4 @@ metadata:
   tested_run_id: '20260922_133327'
   reason: Tencent Cloud EdgeOne free tier prohibits arbitrary TCP socket dial and
     terminates WebSocket proxying on overseas edge nodes
-  verified_at: '2027-01-02T05:54:49.286561+00:00'
+  verified_at: '2027-01-02T07:14:58.580524+00:00'
