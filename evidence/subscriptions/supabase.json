@@ -8,7 +8,7 @@
     "https://sub.ruoyemu.asia/supabase"
   ],
   "http_status": 200,
-  "sha256": "8a5f87e27e8753584f70ab16fc8cf0caf246a5ace0ff229eabedf6de5936445d",
+  "sha256": "a2c62dd669555535b482bc51e9dc5d6c170f27b4c4a46c8d0d9a2c1ef740d655",
   "node_count": 16,
   "status": "VERIFIED_PROXY",
   "unfinished": false,
@@ -21,8 +21,8 @@
     "run_id": "20260922_133327",
     "tested_run_id": "20260922_133327",
     "reason": "Successfully passed 9-round VLESS and generate_204 hard gates with stable egress route",
-    "verified_at": "2027-01-02T05:54:49.260757+00:00"
+    "verified_at": "2027-01-02T06:25:38.116520+00:00"
   },
   "yaml_valid": true,
-  "verified_at": "2027-01-02T05:54:49.273970+00:00"
+  "verified_at": "2027-01-02T06:25:38.128488+00:00"
 }
